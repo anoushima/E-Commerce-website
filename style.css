@@ -1,0 +1,330 @@
+.livora{
+    font-weight: 800;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 1.5rem;
+    letter-spacing: 2px;
+    color: rgb(20, 188, 188);
+    text-decoration: none;
+
+
+}
+
+.navflex{
+    display: flex;
+    justify-content: space-between;
+}
+.nav-bar{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: linear-gradient(to bottom,rgba(0,0,0,0.85),rgba(0,0,0,0.3));
+    z-index: 10;
+    padding: 10px 20px;
+
+}
+
+.navbarnav .nav-link{
+    color: azure;
+    font-weight: 500;
+    margin: 0 10px;
+    transition: color 0.3s ease;
+}
+
+.navbarnav .nav-link:hover{
+    color: #f67998;
+}
+
+.icons i{
+    color: rgb(247, 246, 246);
+    margin-left: 20px;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.icons i:hover{
+    color:#f67998 ;
+}
+
+.imgbg{
+    width: 100%;
+    height: 80vh;
+    object-fit: cover;
+    display: block;
+    position: relative;
+    z-index: 1;
+}
+
+.bgnav{
+    position: relative;
+    width: 100%;
+    height: 80vh;
+    overflow: hidden;
+}
+
+.bgnav::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom,rgba(0,0,0,0.3),rgba(0,0,0,0.6));
+    z-index: 2;
+
+}
+
+
+.img-text{
+    position: absolute;
+    right: 5%;
+    top: 50%;
+    transform: translateY(-50%);
+    text-align: right;
+    color: white;
+    z-index: 3;
+}
+
+.rain{
+    font-size: 3rem;
+    font-weight: 800;
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.5);
+}
+
+.off{
+    font-size: 1.3rem;
+    font-weight: 500;
+    margin-top: 10px;
+    color: #f9dcdc;
+}
+
+.buy-now{
+    margin-top: 20px;
+    background-color: #f67998;
+    border: none;
+    color: white;
+    padding: 10px 25px;
+    border-radius: 25px;
+    font-weight: 600;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.buy-now:hover{
+    background-color:#ff99af ;
+    transform: scale(1.05)
+}
+
+.brands{
+    background-color: #fff;
+    border-top: 1px solid #eee;
+    border-bottom: 1px solid #eee;
+    overflow:auto;
+    white-space: nowrap;
+}
+
+/* .brand{
+    max-width: 120px;
+    height: auto;
+    filter: grayscale(100%);
+    opacity: 0.7;
+    transition: all 0.3s ease;
+} */
+
+.brands .container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    flex-wrap: nowrap;
+}
+
+.brand-img{
+    max-height: 100px;
+    width: auto;
+    filter: grayscale(100%);
+    opacity: 0.7;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.brand-img:hover{
+    filter: grayscale(0%);
+    opacity: 1;
+    transform: scale(1.05);
+}
+
+
+.offers{
+    background-color: #f9f9f9;
+}
+
+.card-offer{
+    position: relative;
+    overflow: hidden;
+}
+
+.cardimg{
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.card-offer:hover .cardimg{
+    transform: scale(1.05);
+}
+
+.cardtext{
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    color: white;
+    text-align: right;
+    z-index: 2;
+}
+
+.cardtext h4{
+    font-weight: 800;
+    font-size: 1.5rem;
+    text-shadow: 1px 1px 5px rgba(0,0,0,0.5);
+    margin-bottom: 10px;
+}
+
+.cardtext .btn{
+    background-color: #f67998;
+    border: none;
+    color: white;
+    font-weight: 600;
+    padding: 8px 20px;
+    transition: all 0.3s ease;
+}
+
+.cardtext .btn:hover{
+    background-color: #ff99af;
+}
+
+.featured{
+    background-color: #fff;
+}
+
+.product-card{
+    border: none;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0px 2px 5px rgba(0,0,0,0.1);
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover{
+    transform: scale(1.05);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15) ;
+}
+
+.product-card img{
+    height: 230px;
+    object-fit: cover;
+}
+
+.rating{
+    font-size: 0.9rem;
+}
+
+.product-modal .modal-content {
+  border-radius: 0;
+  border: none;
+  overflow: hidden;
+  max-height: 90vh;
+}
+
+.product-modal img {
+  object-fit: cover;
+  height: 100%;
+}
+
+.size-btn {
+  border-radius: 0;
+  min-width: 55px;
+  font-size: 0.9rem;
+  letter-spacing: 0.5px;
+  transition: all 0.2s ease-in-out;
+}
+
+.size-btn.active {
+  background-color: #000;
+  color: #fff;
+  border-color: #000;
+}
+
+#productmodal .modal-body {
+  overflow-y: auto;
+}
+
+@media (max-width: 768px) {
+  .product-modal .row {
+    flex-direction: column;
+  }
+  .product-modal img {
+    height: 300px;
+  }
+}
+
+
+footer a:hover {
+  color: #000;
+  text-decoration: underline;
+}
+
+footer .navbar-brand {
+  letter-spacing: 2px;
+}
+
+
+#productSearch {
+  border-radius: 30px;
+  padding: 10px 20px;
+  border: 1px solid #ccc;
+  transition: 0.3s ease;
+}
+
+#productSearch:focus {
+  border-color: #000;
+  box-shadow: 0 0 5px rgba(0,0,0,0.2);
+}
+
+
+/* === SEARCH BAR STYLING & ANIMATION === */
+#searchContainer {
+  display: none;
+  text-align: center;
+  margin: 15px 0;
+  overflow: hidden;
+  transition: max-height 0.4s ease, opacity 0.3s ease;
+  max-height: 0;
+  opacity: 0;
+}
+
+#searchContainer.show {
+  display: block;
+  max-height: 100px; /* enough space for input */
+  opacity: 1;
+}
+
+#searchBar {
+  width: 50%;
+  margin: auto;
+  border-radius: 25px;
+  padding: 8px 15px;
+  border: 1px solid #ccc;
+  transition: all 0.3s ease;
+}
+
+#searchBar:focus {
+  border-color: #000;
+  box-shadow: 0 0 5px rgba(0,0,0,0.2);
+  outline: none;
+}
+
+
+
+
