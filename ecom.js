@@ -1,7 +1,7 @@
 let products={
-        1: { name: "OFF-THE-SHOULDER TOP", brand: "H&M", price: 999, rating: 4, image: "/images/women4.avif", description: "Stylish off-shoulder top, perfect for casual outings." },
+        1: { name: "OFF-THE-SHOULDER TOP", brand: "Versace", price: 999, rating: 4, image: "/images/women4.avif", description: "Stylish off-shoulder top, perfect for casual outings." },
   2: { name: "DRAPED ASYMMETRIC TOP", brand: "H&M", price: 1999, rating: 4, image: "/images/women3.avif", description: "Asymmetric draped top with a modern, chic look." },
-  3: { name: "REGULAR FIT OXFORD SHIRT", brand: "H&M", price: 1099, rating: 4, image: "/images/men1.webp", description: "Classic oxford shirt for smart and casual occasions." },
+  3: { name: "REGULAR FIT OXFORD SHIRT", brand: "Burberry", price: 1099, rating: 4, image: "/images/men1.webp", description: "Classic oxford shirt for smart and casual occasions." },
   4: { name: "ZIP-TOP SWEATSHIRT", brand: "H&M", price: 2099, rating: 4, image: "/images/men2.webp", description: "Soft sweatshirt with a zip top design and comfy fit." },
   5: { name: "LIP OIL", brand: "H&M", price: 499, rating: 4, image: "/images/cosmetics6.jpg", description: "Moisturizing lip oil for shiny and hydrated lips." },
   6: { name: "FLARED-SKIRT DRESS", brand: "H&M", price: 1399, rating: 4, image: "/images/girl1.webp", description: "Beautiful flared skirt dress with a flowy design." },
@@ -16,7 +16,7 @@ let products={
   15:{ name: "LIP-GLOSS BASIC BABE", brand: "H&M", price: 89, rating: 4, image: "/images/cos8.avif", description: "Glossy lip tint that keeps lips hydrated all day." },
   16:{ name: "RUBY TOUCH EDP", brand: "H&M", price: 1299, rating: 4, image: "/images/cos10.avif", description: "Elegant and long-lasting Eau De Parfum scent." },
   17:{ name: "COATED AND BELTED JACKET", brand: "H&M", price: 5999, rating: 4, image: "/images/women11 (1).avif", description: "Stylish coated jacket with a matching belt." },
-  18:{ name: "TOPS", brand: "H&M", price: 499, rating: 4, image: "/images/men11 (2).avif", description: "Soft cotton top designed for everyday comfort." }
+  18:{ name: "REGULAR FIT SINGLE-BREASTED JACKET", brand: "H&M", price: 6999, rating: 4, image: "/images/men11 (2).avif", description: " Regular fit for comfortable wear and a classic silhouette." }
 };
 
    let selectedproduct=null;

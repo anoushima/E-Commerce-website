@@ -293,7 +293,7 @@ footer .navbar-brand {
 }
 
 
-/* === SEARCH BAR STYLING & ANIMATION === */
+
 #searchContainer {
   display: none;
   text-align: center;
@@ -306,7 +306,7 @@ footer .navbar-brand {
 
 #searchContainer.show {
   display: block;
-  max-height: 100px; /* enough space for input */
+  max-height: 100px; 
   opacity: 1;
 }
 
